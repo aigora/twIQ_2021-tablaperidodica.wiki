@@ -22,7 +22,7 @@ OPCION 4
 A continuación, las opciones 5, 6 y 7 son cuestionarios en los cuales se dará la nota que se usará posteriormente. Los cuestionarios son diferentes y muestran si la respuesta esta bien o por lo contrario es errónea. 
 
 CUESTIONARIO 1
-
+![](https://github.com/aigora/twIQ_2021-tablaperidodica/blob/05715f01a1adc83e896e1a24dbdc1348ee7161f8/imagenes/Imagen%206.png)
 CUESTIONARIO 2
 
 CUESTIONARIO 3
