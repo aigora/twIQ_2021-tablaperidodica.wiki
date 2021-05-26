@@ -2,7 +2,7 @@ Bienvenidos a nuestro programa.
 
 Este programa trata temas relacionados con la tabla periódica. Y para comenzar, en el menú de opciones mostraremos el banner junto a las opciones del programa y a su vez la tabla periódica.
 
-![](imagenes/Imagen 1.png)
+![](https://github.com/aigora/twIQ_2021-tablaperidodica/blob/05715f01a1adc83e896e1a24dbdc1348ee7161f8/imagenes/Imagen%201.png)
 
 En primer lugar la opción 1, la cual consiste en introducir las credenciales, en este caso se pide introducir nombre y apellido. El programa pregunta cuantas personas van a registrarse y posteriormente pide los datos. Una vez realizada la función, mostramos un mensaje para volver al menú de opciones.
 
