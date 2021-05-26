@@ -1,7 +1,9 @@
 Bienvenidos a nuestro programa.
 
 Este programa trata temas relacionados con la tabla periódica. Y para comenzar, en el menú de opciones mostraremos el banner junto a las opciones del programa y a su vez la tabla periódica.
+
 ![](imagenes/Imagen 1.png)
+
 En primer lugar la opción 1, la cual consiste en introducir las credenciales, en este caso se pide introducir nombre y apellido. El programa pregunta cuantas personas van a registrarse y posteriormente pide los datos. Una vez realizada la función, mostramos un mensaje para volver al menú de opciones.
 
 La opción dos, consiste en ver las credenciales y así poder comprobar si se han introducido correctamente. Al igual que en la opción anterior se muestra un mensaje para volver al menú.
