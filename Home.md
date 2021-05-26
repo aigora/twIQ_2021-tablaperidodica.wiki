@@ -32,6 +32,7 @@ La ultima opción de nuestro programa consiste en ver las notas que se han sacad
 ![](https://github.com/aigora/twIQ_2021-tablaperidodica/blob/05715f01a1adc83e896e1a24dbdc1348ee7161f8/imagenes/Imagen%209.png)
 
 Por último para salir del programa simplemente introducir la opción que indica el menú y se saldrá del programa.
+
 https://github.com/aigora/twIQ_2021-tablaperidodica/blob/05715f01a1adc83e896e1a24dbdc1348ee7161f8/imagenes/Imagen%2010.png
 
 
