@@ -26,6 +26,7 @@ CUESTIONARIO 1
 CUESTIONARIO 2
 ![](https://github.com/aigora/twIQ_2021-tablaperidodica/blob/05715f01a1adc83e896e1a24dbdc1348ee7161f8/imagenes/Imagen%207.png)
 CUESTIONARIO 3
+![](https://github.com/aigora/twIQ_2021-tablaperidodica/blob/05715f01a1adc83e896e1a24dbdc1348ee7161f8/imagenes/Imagen%208.png)
 
 La ultima opción de nuestro programa consiste en ver las notas que se han sacado en los cuestionarios realizados. Para ello el programa pide al usuario su nombre y apellido y crea un archivo donde guarda tu nota.
 
