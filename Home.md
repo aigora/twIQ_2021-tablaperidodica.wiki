@@ -8,7 +8,7 @@ En primer lugar la opción 1, la cual consiste en introducir las credenciales, e
 ![](https://github.com/aigora/twIQ_2021-tablaperidodica/blob/05715f01a1adc83e896e1a24dbdc1348ee7161f8/imagenes/Imagen%202.png)
 
 La opción dos, consiste en ver las credenciales y así poder comprobar si se han introducido correctamente. Al igual que en la opción anterior se muestra un mensaje para volver al menú.
-
+![](https://github.com/aigora/twIQ_2021-tablaperidodica/blob/05715f01a1adc83e896e1a24dbdc1348ee7161f8/imagenes/Imagen%203.png)
 
 La opción 3 y la opción 4 trabajan de forma parecida, ya que en la opción 3 el programa pedirá el número del elemento mientras en la opción 4 el programa pide el nombre. Una vez introducida la información el programa muestra información sobre ese elemento. Una vez ejecutado el programa pregunta si deseas introducir otro nombre u otro número para dar información sobre otro elemento.
 
