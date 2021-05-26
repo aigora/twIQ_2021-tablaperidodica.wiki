@@ -12,6 +12,13 @@ La opción dos, consiste en ver las credenciales y así poder comprobar si se ha
 
 La opción 3 y la opción 4 trabajan de forma parecida, ya que en la opción 3 el programa pedirá el número del elemento mientras en la opción 4 el programa pide el nombre. Una vez introducida la información el programa muestra información sobre ese elemento. Una vez ejecutado el programa pregunta si deseas introducir otro nombre u otro número para dar información sobre otro elemento.
 
+OPCION 3
+
+![](https://github.com/aigora/twIQ_2021-tablaperidodica/blob/05715f01a1adc83e896e1a24dbdc1348ee7161f8/imagenes/Imagen%204.png)
+
+OPCION 4
+
+
 A continuación, las opciones 5, 6 y 7 son cuestionarios en los cuales se dará la nota que se usará posteriormente. Los cuestionarios son diferentes y muestran si la respuesta esta bien o por lo contrario es errónea. 
 
 CUESTIONARIO 1
